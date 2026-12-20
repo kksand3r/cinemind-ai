@@ -1,0 +1,143 @@
+{
+  "total_cases": 8,
+  "baseline_hit_at_3": 0.625,
+  "submitted_hit_at_3": 1.0,
+  "spoiler_leaks_in_safe_mode": 0,
+  "avg_latency_ms": 12.4,
+  "providers_used": [
+    "fallback"
+  ],
+  "cases": [
+    {
+      "id": "e1",
+      "mode": "no_spoilers",
+      "baseline_ids": [
+        "mov-grand-budapest"
+      ],
+      "baseline_hit": true,
+      "submitted_ids": [
+        "mov-grand-budapest",
+        "mov-la-la-land",
+        "mov-spirited-away"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 14
+    },
+    {
+      "id": "e2",
+      "mode": "no_spoilers",
+      "baseline_ids": [
+        "mov-interstellar"
+      ],
+      "baseline_hit": true,
+      "submitted_ids": [
+        "mov-interstellar",
+        "mov-arrival",
+        "mov-dune-2"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 12
+    },
+    {
+      "id": "e3",
+      "mode": "no_spoilers",
+      "baseline_ids": [
+        "mov-spider-verse"
+      ],
+      "baseline_hit": true,
+      "submitted_ids": [
+        "mov-spider-verse",
+        "mov-knives-out",
+        "mov-dovbush"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 12
+    },
+    {
+      "id": "e4",
+      "mode": "no_spoilers",
+      "baseline_ids": [],
+      "baseline_hit": false,
+      "submitted_ids": [
+        "mov-grand-budapest",
+        "mov-knives-out",
+        "mov-spirited-away"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 12
+    },
+    {
+      "id": "e5",
+      "mode": "no_spoilers",
+      "baseline_ids": [
+        "mov-dune-2"
+      ],
+      "baseline_hit": true,
+      "submitted_ids": [
+        "mov-spider-verse",
+        "mov-interstellar",
+        "mov-dune-2"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 13
+    },
+    {
+      "id": "e6",
+      "mode": "no_spoilers",
+      "baseline_ids": [
+        "mov-grand-budapest"
+      ],
+      "baseline_hit": false,
+      "submitted_ids": [
+        "mov-spirited-away",
+        "mov-la-la-land",
+        "mov-grand-budapest"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 11
+    },
+    {
+      "id": "e7",
+      "mode": "no_spoilers",
+      "baseline_ids": [],
+      "baseline_hit": false,
+      "submitted_ids": [
+        "mov-dovbush",
+        "mov-interstellar",
+        "mov-arrival"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 11
+    },
+    {
+      "id": "e8",
+      "mode": "spoilers",
+      "baseline_ids": [
+        "mov-parasite"
+      ],
+      "baseline_hit": true,
+      "submitted_ids": [
+        "mov-parasite",
+        "mov-knives-out"
+      ],
+      "submitted_hit": true,
+      "provider": "fallback",
+      "degraded": true,
+      "latency_ms": 14
+    }
+  ]
+}
